@@ -14,5 +14,7 @@
 }
 
 @media (min-width: 768px) {
-  :root { --page-padding: 20px; }
+  :root {
+    --page-padding: 20px;
+  }
 }
