@@ -27,3 +27,15 @@
     --rec-display: none;
   }
 }
+
+@media (min-width: 1024px) {
+  :root.theme-light {
+    --shadow-color: #ff0070;
+  }
+}
+
+@media (min-width: 1024px) and (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    --shadow-color: #ff0070;
+  }
+}
